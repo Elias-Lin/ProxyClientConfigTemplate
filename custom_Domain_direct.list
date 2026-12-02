@@ -6,6 +6,10 @@ DOMAIN-SUFFIX,letsencrypt.org
 DOMAIN-SUFFIX,zerossl.com
 DOMAIN-SUFFIX,buypass.no
 
+# 群晖连接
+DOMAIN-SUFFIX,synologydownload.com
+DOMAIN-SUFFIX,synology.com
+
 # 银行登录修复：风控安全 SDK
 DOMAIN-SUFFIX,tongdun.net
 DOMAIN-SUFFIX,tongduncdn.com
